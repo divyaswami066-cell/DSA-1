@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Task1",
+            "request": "launch",
+            "mainClass": "Task1"
+        },
+        {
+            "type": "java",
+            "name": "Run Task2",
+            "request": "launch",
+            "mainClass": "Task2"
+        },
+        {
+            "type": "java",
+            "name": "Run Task3",
+            "request": "launch",
+            "mainClass": "Task3"
+        },
+        {
+            "type": "java",
+            "name": "Run Task4",
+            "request": "launch",
+            "mainClass": "Task4"
+        },
+        {
+            "type": "java",
+            "name": "Run Task5",
+            "request": "launch",
+            "mainClass": "Task5"
+        }
+    ]
+}
